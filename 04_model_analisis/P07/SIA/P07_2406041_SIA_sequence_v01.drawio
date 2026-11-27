@@ -1,0 +1,271 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="gQ156Qj1qvo4aaD27bP1">
+    <mxGraphModel dx="1230" dy="873" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ll-dosen" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#fff2cc;strokeColor=#9673a6;fontStyle=1;size=40;width=160;" value="Dosen" vertex="1">
+          <mxGeometry height="1730" width="160" x="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ll-sistem" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;size=40;width=160;" value=":Sistem Hasil Studi" vertex="1">
+          <mxGeometry height="1730" width="160" x="280" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="act-sistem-1" parent="ll-sistem" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="670" width="10" x="75" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="act-sistem-2" parent="ll-sistem" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="240" width="10" x="75" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="act-sistem-3" parent="ll-sistem" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="480" width="10" x="75" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="ll-nilai" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;size=40;width=160;" value=":Nilai Mata Kuliah" vertex="1">
+          <mxGeometry height="1730" width="160" x="500" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="act-nilai-1" parent="ll-nilai" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="75" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="act-nilai-2" parent="ll-nilai" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="75" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="act-nilai-3" parent="ll-nilai" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="45" width="10" x="75" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="act-nilai-4" parent="ll-nilai" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="45" width="10" x="75" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="act-nilai-5" parent="ll-nilai" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="75" y="1185" as="geometry" />
+        </mxCell>
+        <mxCell id="act-nilai-6" parent="ll-nilai" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="45" width="10" x="75" y="1385" as="geometry" />
+        </mxCell>
+        <mxCell id="ll-admin" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#fff2cc;strokeColor=#9673a6;fontStyle=1;size=40;width=160;" value="Admin Akademik" vertex="1">
+          <mxGeometry height="1730" width="160" x="720" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ll-mhs" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#fff2cc;strokeColor=#9673a6;fontStyle=1;size=40;width=160;" value="Mahasiswa" vertex="1">
+          <mxGeometry height="1730" width="160" x="940" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="frag-alt-nilai" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=60;height=25;fillColor=none;strokeColor=#000000;fontStyle=1;" value="alt" vertex="1">
+          <mxGeometry height="260" width="600" x="60" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="frag-alt-nilai-line" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=4 4;strokeWidth=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="675" as="sourcePoint" />
+            <mxPoint x="660" y="675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="guard-nilai-1" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="[nilai dalam rentang yang sah]" vertex="1">
+          <mxGeometry height="30" width="175" x="150" y="513" as="geometry" />
+        </mxCell>
+        <mxCell id="guard-nilai-2" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="[nilai di luar rentang yang sah]" vertex="1">
+          <mxGeometry height="30" width="180" x="150" y="678" as="geometry" />
+        </mxCell>
+        <mxCell id="frag-alt-khs" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=60;height=25;fillColor=none;strokeColor=#000000;fontStyle=1;" value="alt" vertex="1">
+          <mxGeometry height="255" width="820" x="280" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="frag-alt-khs-line" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=4 4;strokeWidth=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="1540" as="sourcePoint" />
+            <mxPoint x="1100" y="1540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="guard-khs-1" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="[semester sudah dipublikasikan]" vertex="1">
+          <mxGeometry height="30" width="180" x="370" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="guard-khs-2" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="[semester belum dipublikasikan]" vertex="1">
+          <mxGeometry height="30" width="185" x="370" y="1543" as="geometry" />
+        </mxCell>
+        <mxCell id="msg-1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="1. membuka fungsi input nilai mata kuliah">
+          <mxGeometry relative="1" x="-0.85" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="140" y="140" as="sourcePoint" />
+            <mxPoint x="355" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="2. mengambil daftar mata kuliah yang&#xa;diampu dosen pengampu">
+          <mxGeometry relative="1" x="-0.85" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="175" as="sourcePoint" />
+            <mxPoint x="575" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="3. daftar mata kuliah yang diampu">
+          <mxGeometry relative="1" x="0.85" y="-5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="575" y="215" as="sourcePoint" />
+            <mxPoint x="365" y="215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="4. menampilkan daftar mata kuliah yang&#xa;diampu">
+          <mxGeometry relative="1" x="0.907" y="-5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="355" y="255" as="sourcePoint" />
+            <mxPoint x="140" y="255" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-5" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="5. memilih mata kuliah dan mahasiswa">
+          <mxGeometry relative="1" x="-0.907" y="5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="140" y="305" as="sourcePoint" />
+            <mxPoint x="355" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-6" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="6. menampilkan formulir input nilai">
+          <mxGeometry relative="1" x="0.85" y="-5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="355" y="345" as="sourcePoint" />
+            <mxPoint x="140" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-7" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="7. mengisi nilai mata kuliah mahasiswa">
+          <mxGeometry relative="1" x="-0.907" y="5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="140" y="395" as="sourcePoint" />
+            <mxPoint x="355" y="395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="8. validasiRentangNilai(): memeriksa&#xa;rentang nilai yang sah">
+          <mxGeometry relative="1" x="-0.85" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="430" as="sourcePoint" />
+            <mxPoint x="575" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="9. hasil validasi rentang nilai">
+          <mxGeometry relative="1" x="0.85" y="-5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="575" y="465" as="sourcePoint" />
+            <mxPoint x="365" y="465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="10. inputNilai(): menyimpan nilai dengan&#xa;status belum terpublikasi">
+          <mxGeometry relative="1" x="-0.85" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="565" as="sourcePoint" />
+            <mxPoint x="575" y="565" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-11" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="11. konfirmasi nilai tersimpan (belum&#xa;terpublikasi)">
+          <mxGeometry relative="1" x="0.85" y="-5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="575" y="605" as="sourcePoint" />
+            <mxPoint x="365" y="605" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-12" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="12. menampilkan konfirmasi penyimpanan&#xa;nilai">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="355" y="650" as="sourcePoint" />
+            <mxPoint x="140" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-alt-nilai" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="menampilkan pesan nilai di luar rentang&#xa;yang sah; penyimpanan dibatalkan">
+          <mxGeometry relative="1" x="0.907" y="-5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="355" y="745" as="sourcePoint" />
+            <mxPoint x="140" y="745" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="13. memeriksa dan mengesahkan nilai&#xa;mata kuliah">
+          <mxGeometry relative="1" x="0.977" y="-5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="800" y="885" as="sourcePoint" />
+            <mxPoint x="365" y="885" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-14" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="14. publikasikan(): mengubah status nilai&#xa;menjadi sudah dipublikasikan">
+          <mxGeometry relative="1" x="-0.9524" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="940" as="sourcePoint" />
+            <mxPoint x="575" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-15" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="15. konfirmasi nilai sudah dipublikasikan">
+          <mxGeometry relative="1" x="0.9524" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="575" y="980" as="sourcePoint" />
+            <mxPoint x="365" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-16" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="16. menampilkan konfirmasi pengesahan&#xa;dan publikasi nilai">
+          <mxGeometry relative="1" x="-0.977" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="1030" as="sourcePoint" />
+            <mxPoint x="800" y="1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-17" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="17. mengirim pemberitahuan hasil studi&#xa;telah dipublikasikan">
+          <mxGeometry relative="1" x="-0.9847" y="5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="1085" as="sourcePoint" />
+            <mxPoint x="1020" y="1085" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-18" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="18. membuka fungsi lihat KHS">
+          <mxGeometry relative="1" x="0.9542" y="-5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1020" y="1195" as="sourcePoint" />
+            <mxPoint x="365" y="1195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-19" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="19. mengambil daftar semester yang&#xa;sudah dipublikasikan">
+          <mxGeometry relative="1" x="-0.8571" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="1235" as="sourcePoint" />
+            <mxPoint x="575" y="1235" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-20" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="20. daftar semester terpublikasi">
+          <mxGeometry relative="1" x="0.8571" y="-5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="575" y="1275" as="sourcePoint" />
+            <mxPoint x="365" y="1275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-21" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="21. menampilkan daftar semester yang&#xa;sudah dipublikasikan">
+          <mxGeometry relative="1" x="-0.9542" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="1315" as="sourcePoint" />
+            <mxPoint x="1020" y="1315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="22. memilih semester untuk melihat KHS">
+          <mxGeometry relative="1" x="0.9542" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1020" y="1360" as="sourcePoint" />
+            <mxPoint x="365" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;align=left;" value="23. ambilNilaiSemester(): mengambil nilai&#xa;mata kuliah semester terpublikasi">
+          <mxGeometry relative="1" x="-0.9524" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="1435" as="sourcePoint" />
+            <mxPoint x="575" y="1435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-24" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="24. daftar mata kuliah, nilai, dan indeks&#xa;prestasi semester (IPS)">
+          <mxGeometry relative="1" x="0.9524" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="575" y="1475" as="sourcePoint" />
+            <mxPoint x="365" y="1475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="25. menampilkan KHS berisi daftar mata&#xa;kuliah, nilai, dan IPS">
+          <mxGeometry relative="1" x="-0.9847" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="1515" as="sourcePoint" />
+            <mxPoint x="1020" y="1515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-alt-khs" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;curved=0;rounded=0;align=left;dashed=1;" value="menampilkan pesan nilai semester belum&#xa;dipublikasikan; KHS tidak dapat ditampilkan">
+          <mxGeometry relative="1" x="-0.9847" y="5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="365" y="1605" as="sourcePoint" />
+            <mxPoint x="1020" y="1605" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
