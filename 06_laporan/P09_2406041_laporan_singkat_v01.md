@@ -1,0 +1,40 @@
+LAPORAN REVIEW DAN LAPORAN SINGKAT PRAKTIKUM PERTEMUAN 9
+Component Diagram: Dari Class dan Package ke Komponen Perangkat Lunak
+
+Mata Kuliah : Praktikum Analisis dan Desain Berorientasi Objek (IFRWP5149)
+NIM : 2406041
+Nama : Muhammad Ramzy Sunda Permana
+Status Artefak : COMPONENT DIAGRAM
+
+------------------------------------------------------------------------
+
+A. Tujuan Praktikum
+Praktikum pertemuan kesembilan ini bertujuan agar mahasiswa mampu menentukan komponen perangkat lunak studi kasus LAB dari package dan class diagram Pertemuan 8 serta objek antarmuka sequence diagram Pertemuan 7 tanpa mengarang fungsi baru, menuliskan setiap komponen lengkap dengan stereotype `<<component>>`, nama komponen, ikon komponen, dan isi class atau sumber dokumennya, menentukan provided interface dan required interface dengan operasi yang sama persis dengan nama method class Pertemuan 8, menghubungkan soket required interface ke bola provided interface menggunakan assembly connector serta menambahkan port pada batas komponen penyedia, menentukan arah dependensi dari komponen pemakai ke komponen penyedia beserta alasan tertulisnya, serta merancang component diagram SIA dari package Akademik dan objek antarmuka `:Sistem Hasil Studi` diikuti revisi mandiri diagram LAB berdasarkan checklist penilaian dan pencatatan perubahan pada logbook[cite: 55].
+
+B. Dasar Teori
+Component diagram adalah diagram struktur statis UML yang memodelkan bagian-bagian perangkat lunak sebagai komponen modular, layanan yang disediakan dan dibutuhkan melalui interface, serta dependensi antar komponen untuk keseluruhan sistem (bukan per satu use case)[cite: 56]. Penyusunan diagram ini diturunkan dari package dan class diagram Pertemuan 8 serta objek antarmuka sequence Pertemuan 7 berdasarkan aturan OMG UML 2.5.1 sebagai berikut[cite: 56, 57]:
+1. Component (`<<component>>`): Kotak berlabel stereotype `<<component>>`, nama komponen, ikon komponen di sudut kanan atas, serta daftar isi class domain atau sumber objek antarmuka yang dinaunginya[cite: 57].
+2. Provided Interface dan Required Interface: Provided interface digambar sebagai simbol bola (lingkaran kecil) pada sisi komponen penyedia layanan, sedangkan required interface digambar sebagai simbol soket (setengah lingkaran) pada sisi komponen pemakai layanan dengan nama interface dan daftar operasi yang identik dengan nama method class Pertemuan 8[cite: 57].
+3. Assembly Connector dan Port: Assembly connector menghubungkan soket required interface ke bola provided interface sebagai pemenuhan layanan antar komponen, sedangkan port digambar sebagai kotak kecil pada batas komponen sebagai titik interaksi layanan[cite: 57, 58].
+4. Dependency (`<<dependency>>`): Garis panah putus-putus berlabel `<<dependency>>` yang mengarah dari komponen pemakai ke komponen penyedia layanan untuk memperjelas arah ketergantungan secara eksplisit[cite: 57, 58].
+5. Batasan Elemen Non-Komponen: Dokumen keluaran seperti Bukti Pengajuan, Laporan Peminjaman, dan KHS tidak dimodelkan sebagai komponen karena merupakan hasil baca atau cetak[cite: 58]. Selain itu, notasi `<<artifact>>`, `<<manifest>>`, dan delegation connector tidak digambar pada diagram final pertemuan ini karena menjadi cakupan materi deployment diagram pertemuan berikutnya[cite: 57, 58].
+
+C. Hasil Praktikum
+Seluruh artefak Pertemuan 9 disusun di dalam direktori `04_model_analisis/P09` pada folder induk `IFRWP5149_2406041_LabAlat` tanpa mengubah maupun menimpa berkas pertemuan sebelumnya, menggunakan kakas draw.io / diagrams.net[cite: 60]:
+
+1. Studi Kasus Terbimbing - Sistem Informasi Peminjaman dan Pengembalian Peralatan Laboratorium Kampus (Kode: LAB):
+   Menyusun satu berkas component diagram final (`P09_2406041_LAB_component_v01.drawio` dan `.png`) pada `04_model_analisis/P09/LAB` melalui tiga tahapan pengerjaan[cite: 60, 61, 62]:
+- Tahap 1 (Identifikasi Tiga Komponen): Menggambar tiga kotak komponen berjajar dari kiri ke kanan lengkap dengan stereotype `<<component>>` dan ikon komponen, yaitu `Antarmuka Peminjaman` (bersumber dari objek antarmuka `:Sistem Peminjaman` sequence Pertemuan 7), `Pengelola Peminjaman` (memuat class `Peminjaman` dan `Pengembalian` dari package `LabAlat` Pertemuan 8), serta `Pengelola Peralatan` (memuat class `Peralatan` dari package `LabAlat` Pertemuan 8)[cite: 58, 59, 61].
+- Tahap 2 (Provided dan Required Interface): Menambahkan interface `Layanan Peminjaman` (bola pada `Pengelola Peminjaman` dan soket pada `Antarmuka Peminjaman`) dengan operasi `ajukan()`, `prosesKeputusan()`, dan `catatPengembalian()`, serta interface `Layanan Peralatan` (bola pada `Pengelola Peralatan` dan soket pada `Pengelola Peminjaman`) dengan operasi `tambah()`, `ubah()`, `hapus()`, `periksaKetersediaan()`, dan `periksaKondisi()`[cite: 62].
+- Tahap 3 (Assembly Connector, Port, dan Dependency): Menghubungkan pasangan soket dan bola pada kedua interface dengan assembly connector, menempatkan port pada batas kiri komponen `Pengelola Peminjaman` yang dilalui `Layanan Peminjaman`, menggambar dua panah `<<dependency>>` dari `Antarmuka Peminjaman` ke `Pengelola Peminjaman` dan dari `Pengelola Peminjaman` ke `Pengelola Peralatan`, serta melakukan revisi mandiri berdasarkan checklist penilaian dan berkas pembanding[cite: 62, 63].
+
+2. Tugas Praktik - Sistem Informasi Akademik, Component Diagram SIA (Kode: SIA):
+   Menyusun satu berkas component diagram pada `04_model_analisis/P09/SIA` bernama `P09_2406041_SIA_component_v01.drawio` dan `.png` yang diturunkan dari package `Akademik` (class `Mahasiswa` dan `Nilai Mata Kuliah` Pertemuan 8) serta objek antarmuka `:Sistem Hasil Studi` (sequence Pertemuan 7)[cite: 63, 65]. Diagram memuat komponen antarmuka yang terhubung melalui required/provided interface, assembly connector, port pada komponen penyedia utama, serta panah `<<dependency>>` dari komponen pemakai ke komponen penyedia dengan operasi interface yang sama persis dengan method Pertemuan 8 (`tambah()`, `ubah()`, `hapus()`, `inputNilai(nilai: int)`, dan `publikasikan()`)[cite: 63, 64]. Diagram juga dilengkapi catatan tertulis bahwa KHS bukan komponen dan Kalender Akademik tetap menjadi keputusan terbuka[cite: 64].
+
+D. Analisis
+Berdasarkan pemeriksaan keterlacakan terhadap class diagram Pertemuan 8, sequence diagram Pertemuan 7, dan checklist penilaian, pengelompokan class ke dalam komponen terbukti berhasil menyederhanakan arsitektur perangkat lunak tanpa sekadar menyalin kotak class satu per satu[cite: 56, 59, 65]. Pada studi kasus LAB, class `Peminjaman` dan `Pengembalian` digabungkan ke dalam satu komponen `Pengelola Peminjaman` karena keduanya terikat relasi composition dan membentuk satu kesatuan tanggung jawab transaksi, sedangkan `Peralatan` dipisahkan menjadi `Pengelola Peralatan` karena bersifat mandiri dan dapat dikelola tanpa ketergantungan pada proses peminjaman[cite: 58, 59].
+
+Pemisahan antara assembly connector (soket ke bola) dan garis panah `<<dependency>>` dari komponen pemakai ke penyedia memastikan arah ketergantungan layanan terbaca jelas tanpa ambigu[cite: 58]. Seluruh nama operasi pada interface juga telah diverifikasi kesamaannya dengan method Pertemuan 8 (termasuk parameter `inputNilai(nilai: int)` pada tugas SIA), dokumen keluaran seperti Bukti Pengajuan, Laporan Peminjaman, dan KHS tidak dimodelkan sebagai komponen, seluruh alasan keputusan desain telah dicatat pada logbook praktikum, serta berkas sumber `.drawio` telah dipastikan sinkron dengan hasil ekspor `.png`[cite: 63, 64, 65].
+
+E. Kesimpulan
+Praktikum Pertemuan 9 berhasil mentransformasikan model class, package, dan objek antarmuka menjadi arsitektur komponen perangkat lunak berupa satu component diagram studi kasus laboratorium dan satu component diagram sistem informasi akademik[cite: 55, 63]. Penerapan provided/required interface yang tervalidasi terhadap method class, pemasangan assembly connector dan port, serta penentuan arah dependensi berbasis alasan tertulis menghasilkan rancangan komponen yang modular dan konsisten dengan dokumen analisis maupun desain sebelumnya[cite: 55, 57, 65].
