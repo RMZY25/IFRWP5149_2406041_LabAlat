@@ -1,0 +1,129 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="PB-b7A5ujURNIokGwu6P">
+    <mxGraphModel dx="1230" dy="873" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rIKRyULTxy5gaLINIpMQ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="650" width="1200" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;fontColor=#111827;" value="P10 SIA Deployment Diagram Final v01" vertex="1">
+          <mxGeometry height="30" width="330" x="30" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#4B5563;" value="Deployment diagram Sistem Informasi Akademik (SIA) dari komponen Pertemuan 9" vertex="1">
+          <mxGeometry height="24" width="520" x="30" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="node-user" parent="1" style="verticalAlign=top;align=center;spacingTop=12;spacingLeft=2;spacingRight=2;shape=cube;size=14;direction=south;fontStyle=0;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#EBF1F8;strokeColor=#4A6FA5;strokeWidth=1.5;fontSize=12;fontColor=#111827;" value="&lt;b&gt;&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;br&gt;Perangkat Pengguna&lt;/b&gt;" vertex="1">
+          <mxGeometry height="440" width="290" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="art-ui" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#FFF8DC;strokeColor=#C9A227;strokeWidth=1.2;fontSize=11;fontColor=#1F2937;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Antarmuka Hasil Studi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="75" width="180" x="95" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-ui" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#EAF4EA;strokeColor=#4F8A4F;strokeWidth=1.2;fontSize=11;fontColor=#1F2937;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Antarmuka Sistem&lt;br&gt;Hasil Studi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="180" x="95" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-ui-icon" parent="comp-ui" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#4F8A4F;" value="" vertex="1">
+          <mxGeometry height="16" relative="1" width="16" x="1" as="geometry">
+            <mxPoint x="-24" y="8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-manifest-ui" edge="1" parent="1" source="art-ui" style="edgeStyle=none;html=1;dashed=1;dashPattern=5 4;endArrow=open;endSize=8;strokeColor=#1F2937;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#EBF1F8;" target="comp-ui" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="-0.0909" y="45" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-deploy-ui" edge="1" parent="1" source="art-ui" style="edgeStyle=none;html=1;dashed=1;dashPattern=5 4;endArrow=open;endSize=8;strokeColor=#1F2937;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#EBF1F8;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.0852" y="-17" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="40" y="227" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note-user" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#374151;" value="&lt;b&gt;Artifact antarmuka ditempatkan pada perangkat pemakai sebagai titik masuk Sistem Hasil Studi. Nama perangkat adalah keputusan desain.&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="60" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="node-app" parent="1" style="verticalAlign=top;align=center;spacingTop=12;spacingLeft=2;spacingRight=2;shape=cube;size=14;direction=south;fontStyle=0;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#EBF1F8;strokeColor=#4A6FA5;strokeWidth=1.5;fontSize=12;fontColor=#111827;" value="&lt;b&gt;Server Aplikasi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="440" width="340" x="450" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="exec-env" parent="1" style="verticalAlign=top;align=center;spacingTop=8;html=1;whiteSpace=wrap;dashed=1;dashPattern=4 4;fillColor=#FFFFFF;strokeColor=#6B7280;strokeWidth=1.2;fontSize=11;fontColor=#111827;" value="&lt;b&gt;&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;Lingkungan Eksekusi Aplikasi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="360" width="290" x="465" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="art-mhs" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#FFF8DC;strokeColor=#C9A227;strokeWidth=1.2;fontSize=11;fontColor=#1F2937;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Layanan Mahasiswa&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="520" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-mhs" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#EAF4EA;strokeColor=#4F8A4F;strokeWidth=1.2;fontSize=11;fontColor=#1F2937;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Mahasiswa&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="190" x="520" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-mhs-icon" parent="comp-mhs" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#4F8A4F;" value="" vertex="1">
+          <mxGeometry height="16" relative="1" width="16" x="1" as="geometry">
+            <mxPoint x="-24" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-manifest-mhs" edge="1" parent="1" source="art-mhs" style="edgeStyle=none;html=1;dashed=1;dashPattern=5 4;endArrow=open;endSize=8;strokeColor=#1F2937;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;" target="comp-mhs" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="-0.3333" y="45" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-deploy-mhs" edge="1" parent="1" source="art-mhs" style="edgeStyle=none;html=1;dashed=1;dashPattern=5 4;endArrow=open;endSize=8;strokeColor=#1F2937;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=-0.021;exitY=0.4;exitDx=0;exitDy=0;entryX=0.003;entryY=0.219;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" target="exec-env" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.0393" y="-14" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="450" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="art-nilai" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#FFF8DC;strokeColor=#C9A227;strokeWidth=1.2;fontSize=11;fontColor=#1F2937;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Layanan Nilai Mata Kuliah&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="520" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-nilai" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#EAF4EA;strokeColor=#4F8A4F;strokeWidth=1.2;fontSize=11;fontColor=#1F2937;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Nilai&lt;br&gt;Mata Kuliah&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="190" x="520" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-nilai-icon" parent="comp-nilai" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#4F8A4F;" value="" vertex="1">
+          <mxGeometry height="16" relative="1" width="16" x="1" as="geometry">
+            <mxPoint x="-24" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-manifest-nilai" edge="1" parent="1" source="art-nilai" style="edgeStyle=none;html=1;dashed=1;dashPattern=5 4;endArrow=open;endSize=8;strokeColor=#1F2937;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;" target="comp-nilai" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="-0.2" y="45" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-deploy-nilai" edge="1" parent="1" source="art-nilai" style="edgeStyle=none;html=1;dashed=1;dashPattern=5 4;endArrow=open;endSize=8;strokeColor=#1F2937;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.001;entryY=0.682;entryDx=0;entryDy=0;entryPerimeter=0;" target="exec-env" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.0966" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="450" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="node-db" parent="1" style="verticalAlign=top;align=center;spacingTop=12;spacingLeft=2;spacingRight=2;shape=cube;size=14;direction=south;fontStyle=0;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#EBF1F8;strokeColor=#4A6FA5;strokeWidth=1.5;fontSize=12;fontColor=#111827;" value="&lt;b&gt;Server Basis Data&lt;/b&gt;" vertex="1">
+          <mxGeometry height="440" width="290" x="910" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="art-db" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#FFF8DC;strokeColor=#C9A227;strokeWidth=1.2;fontSize=11;fontColor=#1F2937;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Basis Data SIA&lt;/b&gt;&lt;br&gt;(contoh keputusan desain)" vertex="1">
+          <mxGeometry height="75" width="180" x="965" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-deploy-db" edge="1" parent="1" source="art-db" style="edgeStyle=none;html=1;dashed=1;dashPattern=5 4;endArrow=open;endSize=8;strokeColor=#1F2937;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#EBF1F8;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.0852" y="-17" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="910" y="227" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note-db" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#374151;" value="&lt;b&gt;Node dan artifact basis data adalah contoh keputusan desain (opsional / tidak wajib digambar). Artifact ini tidak memanifestasikan komponen Pertemuan 9.&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="930" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="comm-1" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#111827;strokeWidth=1.8;fontSize=10;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" value="&lt;b&gt;jalur komunikasi&lt;/b&gt;">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="330" y="300" as="sourcePoint" />
+            <mxPoint x="450" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comm-2" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#111827;strokeWidth=1.8;fontSize=10;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" value="&lt;b&gt;jalur komunikasi&lt;/b&gt;">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="790" y="300" as="sourcePoint" />
+            <mxPoint x="910" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="footer-note" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1;fontSize=9.5;" value="Catatan: Nama node, nama artifact, dan topologi adalah keputusan desain. KHS tidak digambar sebagai artifact karena KHS adalah dokumen keluaran hasil baca data Mahasiswa dan Nilai Mata Kuliah. Kalender Akademik tetap keputusan terbuka dan tidak digambar sebagai artifact maupun node. Nama server, protokol, dan produk basis data tidak ditulis seolah-olah ditetapkan dokumen." vertex="1">
+          <mxGeometry height="55" width="1160" x="40" y="590" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
