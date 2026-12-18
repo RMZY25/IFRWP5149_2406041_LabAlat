@@ -10,14 +10,20 @@
   </a>
 </div>
 
-<!-- Deretan Badge Warna Senada Matahari -->
+<!-- Deretan Badge Interaktif (Semua Bisa Diklik) -->
 <div align="center">
   <a href="https://github.com/RMZY25" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-RMZY25-181717?style=for-the-badge&logo=github&logoColor=FBBF24" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Mata_Kuliah-IFRWP5149-EA580C?style=for-the-badge&logo=bookstack&logoColor=white" alt="Course" />
-  <img src="https://img.shields.io/badge/Diagram-Draw.io_%7C_UML-D97706?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="Draw.io" />
-  <img src="https://img.shields.io/badge/Progres-Pertemuan_09-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Progress" />
+  <a href="#-struktur--isi-direktori-proyek">
+    <img src="https://img.shields.io/badge/Mata_Kuliah-IFRWP5149-EA580C?style=for-the-badge&logo=bookstack&logoColor=white" alt="Course" />
+  </a>
+  <a href="./04_model_analisis">
+    <img src="https://img.shields.io/badge/Diagram-Draw.io_%7C_UML-D97706?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="Draw.io" />
+  </a>
+  <a href="./04_model_analisis/P10">
+    <img src="https://img.shields.io/badge/Progres-Pertemuan_10-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Progress" />
+  </a>
 </div>
 
 <br/>
@@ -30,17 +36,17 @@
 
 ### 📂 Struktur & Isi Direktori Proyek
 
-Setiap folder terorganisasi berdasarkan tahapan pengerjaan dan pertemuan praktikum (`P01` – `P09`):
+Setiap folder terorganisasi berdasarkan tahapan pengerjaan dan pertemuan praktikum (`P01` – `P10`):
 
 | Direktori | Isi Berkas & Deskripsi Singkat | Cakupan | Status |
 | :--- | :--- | :---: | :---: |
-| 📁 **`00_administrasi`** | Catatan aktivitas & logbook praktikum (`logbook_v01.md`) | `P01` – `P09` | ✅ |
-| 📁 **`01_skenario`** | Dokumen skenario & analisis kebutuhan sistem *LabAlat* | `P01` – `P05` | ✅ |
-| 📁 **`02_template`** | Metadata artefak standar tiap pertemuan (`metadata_artefak_v01.md`) | `P01` – `P09` | ✅ |
-| 📁 **`03_latihan_tools`** | Latihan dasar pemodelan diagram menggunakan Draw.io | `P01` – `P04` | ✅ |
-| 📁 **`04_model_analisis`** | Diagram pemodelan analisis sistem (Use Case, Activity, Class) | `P03` – `P09` | 🔄 |
-| 📁 **`05_model_desain`** | Rancangan arsitektur & pemodelan desain berorientasi objek | *Tahap Lanjut* | ⏳ |
-| 📁 **`06_laporan`** | Laporan singkat hasil pengerjaan mingguan (`laporan_singkat_v01.md`) | `P01` – `P09` | ✅ |
+| 📁 [**`00_administrasi`**](./00_administrasi) | Catatan aktivitas & logbook praktikum (`logbook_v01.md`) | `P01` – `P10` | ✅ |
+| 📁 [**`01_skenario`**](./01_skenario) | Dokumen skenario & analisis kebutuhan sistem *LabAlat* | `P01` – `P05` | ✅ |
+| 📁 [**`02_template`**](./02_template) | Metadata artefak standar tiap pertemuan (`metadata_artefak_v01.md`) | `P01` – `P10` | ✅ |
+| 📁 [**`03_latihan_tools`**](./03_latihan_tools) | Latihan dasar pemodelan diagram menggunakan Draw.io | `P01` – `P04` | ✅ |
+| 📁 [**`04_model_analisis`**](./04_model_analisis) | Diagram pemodelan analisis sistem (Use Case, Activity, Class) | `P03` – `P10` | 🔄 |
+| 📁 [**`05_model_desain`**](./05_model_desain) | Rancangan arsitektur & pemodelan desain berorientasi objek | *Tahap Lanjut* | ⏳ |
+| 📁 [**`06_laporan`**](./06_laporan) | Laporan singkat hasil pengerjaan mingguan (`laporan_singkat_v01.md`) | `P01` – `P10` | ✅ |
 
 ---
 
@@ -49,10 +55,10 @@ Setiap folder terorganisasi berdasarkan tahapan pengerjaan dan pertemuan praktik
 <summary><b>📌 Konvensi Penamaan Berkas (Klik untuk melihat detail)</b></summary>
 <br/>
 
-* **Logbook:** `P[XX]_2406041_logbook_v01.md`
-* **Metadata Artefak:** `P[XX]_metadata_artefak_v01.md`
-* **Diagram Pemodelan:** `P[XX]_2406041_[LAB/SIA]_[jenis_diagram]_v01.drawio`
-* **Laporan Singkat:** `P[XX]_2406041_laporan_singkat_v01.md`
+- **Logbook:** `P[XX]_2406041_logbook_v01.md`
+- **Metadata Artefak:** `P[XX]_metadata_artefak_v01.md`
+- **Diagram Pemodelan:** `P[XX]_2406041_[LAB/SIA]_[jenis_diagram]_v01.drawio`
+- **Laporan Singkat:** `P[XX]_2406041_laporan_singkat_v01.md`
 
 </details>
 
